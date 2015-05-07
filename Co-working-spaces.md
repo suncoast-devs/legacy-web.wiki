@@ -14,3 +14,5 @@ Some local co-working spaces; please update and expand.
 * [CoWork Tampa](http://coworktampa.com/)
 * [CoWork Ybor](http://www.coworkybor.com/)
 * [CoCreativ](http://www.cocreativ.com/)
+* [Oxford Exchange Commerce Club](http://oxfordexchange.com/corporate-office-space-rentals-tampa/)
+* [Center Club](http://www.clubcorp.com/Clubs/Centre-Club/Business-Amenities/Work-Spaces)
