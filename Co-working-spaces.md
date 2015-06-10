@@ -3,6 +3,7 @@ Some local co-working spaces; please update and expand.
 ### Clearwater
 
 * [The Hub](http://thehubclearwater.com/)
+* [TAFFIE](http://taffie.net/workspace/)
 
 ### St. Pete
 
