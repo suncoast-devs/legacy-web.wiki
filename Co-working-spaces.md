@@ -17,3 +17,5 @@ Some local co-working spaces; please update and expand.
 * [CoCreativ](http://www.cocreativ.com/)
 * [Oxford Exchange Commerce Club](http://oxfordexchange.com/corporate-office-space-rentals-tampa/)
 * [Center Club](http://www.clubcorp.com/Clubs/Centre-Club/Business-Amenities/Work-Spaces)
+* [Tampa Hackerspace](http://tampahackerspace.com)
+
